@@ -26,3 +26,9 @@ outputs/
 venv/
 .venv/
 
+
+# Large outputs
+*.mp4
+*.pdf
+*.xlsx
+*.csv
