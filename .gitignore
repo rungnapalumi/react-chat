@@ -1,0 +1,28 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local env files
+.env
+.env.*
+.python-version
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Runtime/generated folders
+uploads/
+outputs/
+
+# Virtual environments
+venv/
+.venv/
+
